@@ -1,5 +1,6 @@
 a, b = map(int, input().split())
-if (a%2 == b%2):
+if not (a+b)%2:
+# сума чисел однакової парності завжди парне число (остача 0)
     print("Yes")
 else:
     print("No")
